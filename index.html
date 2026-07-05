@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planet Dawah | Spreading the Message of Islam</title>
+<meta name="description" content="Planet Dawah - 6M+ listeners, 28K+ followers. Islamic podcast, AI chatbot, and app. TikTok & Instagram @planet_dawah">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">&#127757; Planet Dawah</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#podcast">Podcast</a></li>
+    <li><a href="#app">App</a></li>
+    <li><a href="#ai">AI</a></li>
+    <li><a href="#social">Connect</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('app').scrollIntoView({behavior:'smooth'})">Download App</button>
+  <button class="hamburger" id="hamburger">&#9776;</button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#podcast" onclick="closeMenu()">Podcast</a>
+  <a href="#app" onclick="closeMenu()">App</a>
+  <a href="#ai" onclick="closeMenu()">AI</a>
+  <a href="#social" onclick="closeMenu()">Connect</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <p class="bismillah">&#1576;&#1616;&#1587;&#1618;&#1605;&#1616; &#1575;&#1604;&#1604;&#1607;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1618;&#1605;&#1614;&#1606;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1616;&#1610;&#1618;&#1605;&#1616;</p>
+  <span class="hero-tag">Spreading the Message of Islam</span>
+  <h1>PLANET<br><span>DAWAH</span></h1>
+  <p class="hero-sub">A universe of knowledge, faith, and community &mdash; rising like the dawn above the horizon of the world.</p>
+  <div class="hero-btns">
+    <a href="#podcast" class="btn-primary">Explore Podcast</a>
+    <a href="#app" class="btn-secondary">Get the App</a>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stat">
+    <span class="stat-num" data-count="28000">0</span>
+    <span class="stat-label">Podcast Followers</span>
+  </div>
+  <div class="stat-div"></div>
+  <div class="stat">
+    <span class="stat-num" data-count="6000000">0</span>
+    <span class="stat-label">Total Listeners</span>
+  </div>
+  <div class="stat-div"></div>
+  <div class="stat">
+    <span class="stat-num">2</span>
+    <span class="stat-label">Social Platforms</span>
+  </div>
+  <div class="stat-div"></div>
+  <div class="stat">
+    <span class="stat-num">&#8734;</span>
+    <span class="stat-label">Knowledge Shared</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-text reveal">
+      <span class="section-tag">Our Mission</span>
+      <h2>Dawah for the <em>Digital Age</em></h2>
+      <p>Planet Dawah is a movement dedicated to spreading authentic Islamic knowledge across the digital universe. From thought-provoking podcast episodes to viral content, we meet people where they are.</p>
+      <p>With over 6 million listeners and a passionate community of 28K+ podcast followers, we are one of the most listened-to Islamic platforms online &mdash; and we&rsquo;re just getting started.</p>
+      <div class="about-quote">&ldquo;Convey from me, even if it is one verse.&rdquo;<br><small>&mdash; Prophet Muhammad &#65018;</small></div>
+    </div>
+    <div class="about-visual reveal">
+      <canvas id="earth-mini" width="300" height="300"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- PODCAST -->
+<section id="podcast">
+  <div class="podcast-inner">
+    <div class="reveal">
+      <span class="section-tag">Now Streaming</span>
+      <h2>The <em>Podcast</em></h2>
+      <p class="section-sub">From theology to real-life questions &mdash; every episode brings clarity to your faith. Available on Spotify, Apple Podcasts and everywhere you listen.</p>
+    </div>
+    <div class="podcast-grid">
+      <div class="ep-card reveal">
+        <div class="ep-num">Episode Highlight</div>
+        <div class="ep-title">Understanding Tawheed in the Modern World</div>
+        <div class="ep-desc">A deep dive into the oneness of Allah and how it anchors the believer in today&rsquo;s age of distraction and doubt.</div>
+        <div class="ep-play">&#9654;</div>
+      </div>
+      <div class="ep-card reveal">
+        <div class="ep-num">Episode Highlight</div>
+        <div class="ep-title">Common Questions Non-Muslims Ask About Islam</div>
+        <div class="ep-desc">Addressing the most searched questions about Islam with clarity, compassion, and scholarly grounding.</div>
+        <div class="ep-play">&#9654;</div>
+      </div>
+      <div class="ep-card reveal">
+        <div class="ep-num">Episode Highlight</div>
+        <div class="ep-title">The Power of Dhikr &mdash; Remembering Allah Daily</div>
+        <div class="ep-desc">Practical guidance on integrating the remembrance of Allah into your routine and transforming your mindset.</div>
+        <div class="ep-play">&#9654;</div>
+      </div>
+    </div>
+    <div class="podcast-platforms reveal">
+      <span class="platform-label">Listen on</span>
+      <div class="platform-tags">
+        <span class="ptag">&#127897;&#65039; Spotify</span>
+        <span class="ptag">&#127897;&#65039; Apple Podcasts</span>
+        <span class="ptag">&#127897;&#65039; Google Podcasts</span>
+        <span class="ptag">&#127897;&#65039; YouTube</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APP LAUNCH -->
+<section id="app">
+  <div class="app-inner">
+    <div class="reveal">
+      <span class="app-badge">&#128640; New Launch</span>
+      <h2>The Planet<br><em>Dawah App</em></h2>
+      <p class="app-desc">Your complete Islamic companion &mdash; stream every episode, get AI-powered answers to your Islamic questions, and stay connected to the ummah wherever you are.</p>
+      <ul class="app-features">
+        <li>Full podcast library &mdash; all episodes, all time</li>
+        <li>Islamic AI Chatbot &mdash; questions answered Islamically</li>
+        <li>Daily reminders and Quran reflections</li>
+        <li>Live notifications for new content</li>
+        <li>Community Q&amp;A and discussion</li>
+      </ul>
+      <div class="app-btns">
+        <a href="#" class="btn-primary">&#128241; Download for iOS</a>
+        <a href="#" class="btn-store-android">&#129468; Download for Android</a>
+      </div>
+    </div>
+    <div class="phone-mockup reveal">
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="phone-logo">&#127757;<br>Planet Dawah</div>
+          <div class="phone-subtitle">Islamic Knowledge App</div>
+          <div class="phone-ai">
+            <div class="phone-ai-label"><span class="pulse-dot"></span>AI Chatbot &middot; Islamic Q&amp;A</div>
+            <div class="phone-q">User: Is music haram in Islam?</div>
+            <div class="phone-a">Scholars differ on this. The majority hold music with inappropriate content impermissible. Nasheeds are generally permitted...</div>
+          </div>
+          <div class="phone-stats">
+            <div class="phone-stat-box">
+              <div class="phone-stat-val">28K+</div>
+              <div class="phone-stat-lbl">Followers</div>
+            </div>
+            <div class="phone-stat-box">
+              <div class="phone-stat-val">6M+</div>
+              <div class="phone-stat-lbl">Listeners</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI CHATBOT -->
+<section id="ai">
+  <div class="ai-inner reveal">
+    <span class="section-tag">New Feature</span>
+    <h2>AI for <em>Islamic Questions</em></h2>
+    <p class="section-sub" style="max-width:520px;margin:0 auto .5rem;">Our AI chatbot answers exclusively Islamic questions &mdash; grounded in Quran, Sunnah, and established scholarship. Ask anything about your deen.</p>
+    <div class="ai-chat-demo">
+      <div class="chat-header">
+        <div class="chat-dot cd-r"></div>
+        <div class="chat-dot cd-y"></div>
+        <div class="chat-dot cd-g"></div>
+        <span class="chat-title">Planet Dawah AI &middot; Islamic Q&amp;A</span>
+      </div>
+      <div class="chat-messages">
+        <div class="msg msg-user">
+          <div class="msg-avatar user-av">U</div>
+          <div class="msg-bubble">What is the ruling on combining prayers when travelling?</div>
+        </div>
+        <div class="msg msg-bot">
+          <div class="msg-avatar bot-av">&#127757;</div>
+          <div class="msg-bubble">When travelling, it is permissible to combine Dhuhr with Asr, and Maghrib with Isha &mdash; either at the time of the first prayer (Jam&rsquo; Taqdeem) or the second (Jam&rsquo; Ta&rsquo;kheer). This is established in Sahih Muslim. Shortening prayers (Qasr) is also permitted &mdash; reducing four-rak&rsquo;ah prayers to two. May Allah make your journey easy.</div>
+        </div>
+        <div class="msg msg-user">
+          <div class="msg-avatar user-av">U</div>
+          <div class="msg-bubble">JazakAllah Khair! What about fasting while travelling?</div>
+        </div>
+        <div class="msg msg-bot">
+          <div class="msg-avatar bot-av">&#127757;</div>
+          <div class="msg-bubble">The Quran (2:184&ndash;185) grants the traveller a concession to break their fast and make up those days later. Both fasting and not fasting are valid &mdash; the Prophet &#65018; did both, indicating flexibility based on one&rsquo;s condition and hardship.</div>
+        </div>
+      </div>
+    </div>
+    <a href="#app" class="btn-primary" style="display:inline-block;margin-top:2.5rem;">Try the AI Chatbot</a>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section id="social">
+  <div class="social-inner reveal">
+    <span class="section-tag">Follow the Journey</span>
+    <h2>Find Us on <em>Every Platform</em></h2>
+    <p class="section-sub">Join millions of listeners and followers. New content released every week.</p>
+    <div class="social-links">
+      <a href="https://www.tiktok.com/@planet_dawah" target="_blank" rel="noopener" class="social-card">
+        <div class="social-icon">&#127925;</div>
+        <div class="social-name">TikTok</div>
+        <div class="social-handle">@planet_dawah</div>
+      </a>
+      <a href="https://www.instagram.com/planet_dawah" target="_blank" rel="noopener" class="social-card">
+        <div class="social-icon">&#128247;</div>
+        <div class="social-name">Instagram</div>
+        <div class="social-handle">@planet_dawah</div>
+      </a>
+      <a href="#podcast" class="social-card">
+        <div class="social-icon">&#127897;&#65039;</div>
+        <div class="social-name">Podcast</div>
+        <div class="social-handle">28K+ Followers</div>
+      </a>
+      <a href="#app" class="social-card">
+        <div class="social-icon">&#128241;</div>
+        <div class="social-name">App</div>
+        <div class="social-handle">iOS &amp; Android</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-logo">&#127757; Planet Dawah</span>
+    <p class="footer-bismillah">&#1576;&#1616;&#1587;&#1618;&#1605;&#1616; &#1575;&#1604;&#1604;&#1607;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1618;&#1605;&#1614;&#1606;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1616;&#1610;&#1618;&#1605;&#1616;</p>
+    <p class="footer-copy">Spreading the Message of Islam &middot; @planet_dawah &middot; 6M+ Listeners</p>
+    <div class="footer-links">
+      <a href="https://www.tiktok.com/@planet_dawah" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.instagram.com/planet_dawah" target="_blank" rel="noopener">Instagram</a>
+      <a href="#podcast">Podcast</a>
+      <a href="#app">App</a>
+      <a href="#ai">AI Chatbot</a>
+    </div>
+    <p class="footer-bottom">&copy; 2025 Planet Dawah. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
